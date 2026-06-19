@@ -1,0 +1,16 @@
+.contenedor {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
